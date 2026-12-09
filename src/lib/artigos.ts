@@ -126,6 +126,39 @@ export const artigos: Artigo[] = [
       { p: "É isso que eu faço na imersão in-company IA que resolve: em um dia, seus gestores transformam uma rotina que trava em uma ferramenta no celular da equipe, sem programador. Saiba mais em esterzen.com/ia-que-resolve." },
     ],
   },
+  {
+    slug: "conhecimento-da-fabrica-no-balcao",
+    titulo: "O que só quem faz sabe não chega ao balcão sozinho",
+    descricao:
+      "Como a IA transformou o conhecimento de quem faz o produto em treinamento curto para quem vende.",
+    data: "2026-12-11",
+    tema: "IA na liderança",
+    blocos: [
+      { p: "Numa rede de padarias, quem mais sabe do pão está na fábrica. Quem vende o pão está no balcão." },
+      { p: "O cliente pergunta por que o pão de hoje está diferente, se tem glúten, de onde vem a farinha. A resposta certa existe, mas está na cabeça de quem faz." },
+      { p: "Nas lojas da Oh My Bread, a responsável pela fábrica gravou explicações para a equipe: fermentação, farinhas, o que fazer quando o cliente reclama. Depois, com IA, eu transcrevi as gravações, separei por assunto e transformei em módulos curtos de treinamento, cada um com título e descrição. Fizemos o mesmo com a responsável pelas massas e molhos." },
+      { p: "Sem estúdio e sem programador. O que mudou foi o caminho do conhecimento: saiu de uma conversa que só quem estava presente ouviu e virou material que a atendente nova assiste antes de atender." },
+      { p: "Para esta semana: escolha a pergunta de cliente que a sua equipe mais responde com \"vou ver e te falo\". Grave quem sabe responder, em dois minutos, no celular. Esse é o primeiro módulo." },
+      { p: "É isso que eu faço na imersão in-company IA que resolve: em um dia, seus gestores transformam uma rotina que trava em uma ferramenta no celular da equipe, sem programador. Saiba mais em esterzen.com/ia-que-resolve." },
+    ],
+  },
+  {
+    slug: "quanto-mandar-para-cada-loja",
+    titulo: "Quanto mandar para cada loja amanhã?",
+    descricao:
+      "Juntar o que foi enviado e o que voltou, por loja e por pão, e transformar isso num relatório diário feito com IA.",
+    data: "2026-12-18",
+    tema: "IA na liderança",
+    blocos: [
+      { p: "Numa rede de padarias, toda noite alguém decide quantos pães vão para cada loja no dia seguinte. Mandou pouco, falta. Mandou muito, volta." },
+      { p: "Nas lojas da Oh My Bread, essa decisão era feita numa planilha, com base na experiência de quem distribui. A planilha mostrava o que ia. O que voltava ficava em outro lugar." },
+      { p: "Antes de pensar em ferramenta, a gente juntou as duas pontas: quanto foi enviado e quanto voltou, por loja e por pão, todos os dias." },
+      { p: "Com isso, eu montei com IA, sem programador, um relatório diário que cruza os dois lados e aponta onde mandar menos e onde está faltando. A decisão continua sendo de quem distribui. O que mudou é que ela deixa de ser feita no escuro." },
+      { p: "O ganho não é a tecnologia. É a pergunta certa chegando todo dia: o que a gente está mandando que o cliente não está levando?" },
+      { p: "Para esta semana: escolha uma decisão que a sua equipe toma todo dia no feeling. Durante cinco dias, anote o que foi decidido e o que aconteceu depois. Esse registro é a base de qualquer ferramenta." },
+      { p: "É isso que eu faço na imersão in-company IA que resolve: em um dia, seus gestores transformam uma rotina que trava em uma ferramenta no celular da equipe, sem programador. Saiba mais em esterzen.com/ia-que-resolve." },
+    ],
+  },
 ];
 
 // Só aparecem no site os artigos com data de hoje ou anterior (horário de Brasília).
