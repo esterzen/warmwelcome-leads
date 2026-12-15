@@ -159,6 +159,23 @@ export const artigos: Artigo[] = [
       { p: "É isso que eu faço na imersão in-company IA que resolve: em um dia, seus gestores transformam uma rotina que trava em uma ferramenta no celular da equipe, sem programador. Saiba mais em esterzen.com/ia-que-resolve." },
     ],
   },
+  {
+    slug: "a-regra-que-so-uma-pessoa-sabe",
+    titulo: "A regra que só uma pessoa sabe",
+    descricao:
+      "Antes de colocar IA no fechamento da equipe, escreva as regras que hoje só estão na cabeça de quem faz.",
+    data: "2026-12-25",
+    tema: "IA na liderança",
+    blocos: [
+      { p: "Todo fim de mês, numa rede de lojas, alguém abre o relatório de turnos e monta o pagamento da equipe à mão. Loja por loja, pessoa por pessoa: turno extra, domingo, feriado, almoço, desconto com o dia em que aconteceu." },
+      { p: "As regras existem. Estão na cabeça de quem faz. Domingo não entra junto com feriado. Quem cobriu outra unidade continua na aba da loja de origem. Turno extra vai com as datas, não só com a quantidade." },
+      { p: "Enquanto essa pessoa digita, ela não está na loja. E se ela falta no fechamento, ninguém sabe fazer igual." },
+      { p: "O primeiro passo não foi a IA. Foi escrever as regras: o que conta como extra, onde cada pessoa entra, o que precisa aparecer quando tem desconto ou férias. Com as regras escritas, o relatório de turnos entra e a planilha sai organizada por loja, pronta para conferir." },
+      { p: "Quem fazia deixa de digitar e passa a revisar. E a conversa com a equipe sai do \"acho que está certo\" para \"está aqui o dia do seu domingo\"." },
+      { p: "IA na gestão não começa pela ferramenta. Começa pela regra que só uma pessoa sabe, escrita para que qualquer um consiga seguir." },
+      { p: "Na imersão in-company IA que resolve, seus gestores escolhem um processo assim e saem com a ferramenta rodando, sem programador. Saiba mais em esterzen.com/ia-que-resolve." },
+    ],
+  },
 ];
 
 // Só aparecem no site os artigos com data de hoje ou anterior (horário de Brasília).
