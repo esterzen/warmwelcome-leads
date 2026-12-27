@@ -176,6 +176,23 @@ export const artigos: Artigo[] = [
       { p: "Na imersão in-company IA que resolve, seus gestores escolhem um processo assim e saem com a ferramenta rodando, sem programador. Saiba mais em esterzen.com/ia-que-resolve." },
     ],
   },
+  {
+    slug: "a-rotina-que-dependia-de-alguem-lembrar",
+    titulo: "A rotina que dependia de alguém lembrar",
+    descricao:
+      "Antes de colocar IA numa rotina, separe a decisão da execução e escreva a regra.",
+    data: "2027-01-01",
+    tema: "IA na liderança",
+    blocos: [
+      { p: "Até este mês, as minhas publicações dependiam de um lembrete. Todo dia alguém precisava lembrar o que ia para o Instagram, o que ia para o LinkedIn, o que ia para o Google. Num dia em que esse lembrete falhou, nada saiu." },
+      { p: "O problema não era a ferramenta. Era que a regra estava na cabeça de uma pessoa." },
+      { p: "Então eu fiz o que digo para os meus clientes fazerem: escrevi a regra antes de automatizar. Virou uma planilha simples. Cada linha é uma peça: data, canal, imagem, texto e uma coluna chamada \"aprovado\"." },
+      { p: "Com isso escrito, montei com IA, sem programador, um fluxo que todo dia de manhã lê a planilha e publica só o que estiver aprovado para aquela data. Depois marca a linha como publicada. Se algo dá errado, a linha mostra o motivo." },
+      { p: "O que não mudou: a decisão continua sendo minha. Nada sai sem o \"sim\". A IA não escolhe o que publicar. Ela tira de mim a parte de lembrar." },
+      { p: "É isso que vale para qualquer gestor. Antes de pensar em IA, pergunte: que rotina da minha equipe depende de alguém lembrar? Escreva essa rotina numa folha, com a decisão separada da execução. Esse é o primeiro passo." },
+      { p: "Na imersão in-company IA que resolve, seus gestores escolhem uma rotina assim e saem com a ferramenta rodando, sem programador. Saiba mais em esterzen.com/ia-que-resolve." },
+    ],
+  },
 ];
 
 // Só aparecem no site os artigos com data de hoje ou anterior (horário de Brasília).
