@@ -196,5 +196,405 @@
   "fixt": {
    "411.03": "E"
   }
+ },
+ {
+  "id": "k15",
+  "cap": "cap1_01-08",
+  "a": 99.4,
+  "b": 133.9,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Escalar não é abrir loja.",
+   "É estratégia, não custo."
+  ],
+  "cta": "LI",
+  "clip_guess": 92,
+  "fix": {},
+  "fixt": {
+   "117.95": "melhoro"
+  },
+  "drop": []
+ },
+ {
+  "id": "k16",
+  "cap": "cap1_01-08",
+  "a": 260.2,
+  "b": 301.7,
+  "label": "ESTER ZEN · ATENDIMENTO",
+  "hook": [
+   "Todo mundo vende.",
+   "Até a tia do café."
+  ],
+  "cta": "EQ",
+  "clip_guess": 253,
+  "fix": {},
+  "fixt": {
+   "294.15": "",
+   "294.43": "mal",
+   "294.53": "o"
+  },
+  "drop": []
+ },
+ {
+  "id": "k17",
+  "cap": "cap1_01-08",
+  "a": 303.5,
+  "b": 351.4,
+  "label": "ESTER ZEN · LIDERANÇA",
+  "hook": [
+   "A dona Maria do café",
+   "entendeu a meta."
+  ],
+  "cta": "LI",
+  "clip_guess": 296,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k18",
+  "cap": "cap1_01-08",
+  "a": 394.9,
+  "b": 433.8,
+  "label": "ESTER ZEN · LIDERANÇA",
+  "hook": [
+   "Quem não tem indicador",
+   "cobra qualquer coisa."
+  ],
+  "cta": "LI",
+  "clip_guess": 387,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k19",
+  "cap": "cap2_01-07",
+  "a": 185.4,
+  "b": 230.6,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Branding é necessário.",
+   "Mas não paga o mês."
+  ],
+  "cta": "EQ",
+  "clip_guess": 178,
+  "fix": {
+   "branding": "branding"
+  },
+  "fixt": {
+   "218.33": "a",
+   "218.41": "não",
+   "218.55": "ser que"
+  },
+  "drop": []
+ },
+ {
+  "id": "k20",
+  "cap": "cap3_01-07",
+  "a": 27.0,
+  "b": 70.5,
+  "label": "ESTER ZEN · LIDERANÇA",
+  "hook": [
+   "Se dá errado na frente,",
+   "a gestão está errada."
+  ],
+  "cta": "LI",
+  "clip_guess": 20,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k21",
+  "cap": "cap3_01-07",
+  "a": 70.7,
+  "b": 98.95,
+  "label": "ESTER ZEN · LIDERANÇA",
+  "hook": [
+   "Não adianta só",
+   "treinar a ponta."
+  ],
+  "cta": "LI",
+  "clip_guess": 63,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k22",
+  "cap": "cap3_01-07",
+  "a": 266.7,
+  "b": 292.3,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Sem dinheiro para um time?",
+   "Começa com uma pessoa."
+  ],
+  "cta": "EQ",
+  "clip_guess": 259,
+  "fix": {},
+  "fixt": {
+   "274.32": "doze."
+  },
+  "drop": []
+ },
+ {
+  "id": "k23",
+  "cap": "cap4_3_01-07",
+  "a": 105.8,
+  "b": 168.5,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Meu CRM era o celular",
+   "na beira da praia."
+  ],
+  "cta": "EQ",
+  "clip_guess": 98,
+  "fix": {
+   "rossava": "roçava"
+  },
+  "fixt": {
+   "157.59": "",
+   "157.69": "adiantava",
+   "158.45": "uma",
+   "158.69": "superplanilha de"
+  },
+  "drop": []
+ },
+ {
+  "id": "k24",
+  "cap": "cap4_3_01-07",
+  "a": 368.9,
+  "b": 416.0,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "“Está caro.”",
+   "Ele não viu o valor."
+  ],
+  "cta": "EQ",
+  "clip_guess": 362,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k25",
+  "cap": "cap4_3_01-07",
+  "a": 498.0,
+  "b": 551.2,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Toda dúvida do cliente",
+   "é conteúdo."
+  ],
+  "cta": "EQ",
+  "clip_guess": 491,
+  "fix": {
+   "faque,": "FAQ,",
+   "faque": "FAQ",
+   "Dourado,": "dourado,"
+  },
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k26",
+  "cap": "cap5_3_01-07",
+  "a": 211.8,
+  "b": 235.9,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "“Meu Instagram não vende.”",
+   "Não vende mesmo."
+  ],
+  "cta": "EQ",
+  "clip_guess": 204,
+  "fix": {
+   "meu": "Meu"
+  },
+  "fixt": {
+   "216.04": "",
+   "216.22": "a",
+   "216.34": "dar essa"
+  },
+  "drop": []
+ },
+ {
+  "id": "k27",
+  "cap": "cap5_3_01-07",
+  "a": 741.2,
+  "b": 793.6,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Rede social é",
+   "terreno alugado."
+  ],
+  "cta": "EQ",
+  "clip_guess": 734,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k28",
+  "cap": "cap5_3_01-07",
+  "a": 927.5,
+  "b": 965.0,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Tráfego com resultado",
+   "garantido? Vire as costas."
+  ],
+  "cta": "EQ",
+  "clip_guess": 920,
+  "fix": {},
+  "fixt": {
+   "938.02": "Vai embora,",
+   "942.14": "funcione",
+   "942.52": "",
+   "942.74": "garantido."
+  },
+  "drop": []
+ },
+ {
+  "id": "k29",
+  "cap": "cap6_01-08",
+  "a": 143.2,
+  "b": 173.9,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Argumento para o RH",
+   "não convence o gerente."
+  ],
+  "cta": "EQ",
+  "clip_guess": 136,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k30",
+  "cap": "cap6_01-08",
+  "a": 393.6,
+  "b": 435.7,
+  "label": "ESTER ZEN · ATENDIMENTO",
+  "hook": [
+   "O pós-venda virou",
+   "parte da jornada."
+  ],
+  "cta": "EQ",
+  "clip_guess": 386,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k31",
+  "cap": "cap5_3_01-07",
+  "a": 997.2,
+  "b": 1050.5,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Pediu indicação?",
+   "Escreva a mensagem."
+  ],
+  "cta": "EQ",
+  "clip_guess": 990,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k32",
+  "cap": "cap1_01-07",
+  "a": 327.3,
+  "b": 362.7,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Ninguém fica pronto",
+   "em um dia de academia."
+  ],
+  "cta": "EQ",
+  "clip_guess": 320,
+  "fix": {},
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k33",
+  "cap": "cap8_01-08",
+  "a": 71.9,
+  "b": 98.95,
+  "label": "ESTER ZEN · ATENDIMENTO",
+  "hook": [
+   "Não saia do atendimento",
+   "sem oferecer algo além."
+  ],
+  "cta": "EQ",
+  "clip_guess": 64,
+  "fix": {},
+  "fixt": {
+   "87.51": "chamo de",
+   "87.61": "cross-sell,",
+   "88.31": "upsell,"
+  },
+  "drop": []
+ },
+ {
+  "id": "k34",
+  "cap": "cap8_01-08",
+  "a": 456.7,
+  "b": 486.5,
+  "label": "ESTER ZEN · ATENDIMENTO",
+  "hook": [
+   "Dois anos na clínica",
+   "e ninguém ofereceu nada."
+  ],
+  "cta": "EQ",
+  "clip_guess": 449,
+  "fix": {
+   "dá": "da"
+  },
+  "fixt": {},
+  "drop": []
+ },
+ {
+  "id": "k35",
+  "cap": "cap8_01-08",
+  "a": 548.1,
+  "b": 584.5,
+  "label": "ESTER ZEN · ATENDIMENTO",
+  "hook": [
+   "Ligou para saber se ele",
+   "usou o que comprou?"
+  ],
+  "cta": "EQ",
+  "clip_guess": 541,
+  "fix": {
+   "Jornado": "Jornada",
+   "bijoteria": "bijuteria"
+  },
+  "fixt": {
+   "550.59": "para",
+   "567.87": "para"
+  },
+  "drop": []
+ },
+ {
+  "id": "k36",
+  "cap": "cap9_01-08",
+  "a": 251.4,
+  "b": 292.0,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Tudo dá trabalho.",
+   "Corte o que não dá resultado."
+  ],
+  "cta": "EQ",
+  "clip_guess": 244,
+  "fix": {},
+  "fixt": {},
+  "drop": []
  }
 ]
