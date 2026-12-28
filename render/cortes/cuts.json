@@ -1,0 +1,200 @@
+[
+ {
+  "id": "k01",
+  "cap": "cap10_01-08",
+  "a": 411,
+  "b": 467.2,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Seu negócio é vendas.",
+   "Não tem fórmula mágica."
+  ],
+  "cta": "EQ",
+  "clip_guess": 404
+ },
+ {
+  "id": "k02",
+  "cap": "cap10_01-08",
+  "a": 516.5,
+  "b": 559,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "“A sua pizza acabou de chegar.”",
+   "O CRM que estava na cabeça."
+  ],
+  "cta": "EQ",
+  "fix": {
+   "blumenal": "blumenau",
+   "jurema,": "Jurema,",
+   "jurema": "Jurema",
+   "e": "e"
+  },
+  "clip_guess": 510,
+  "fixt": {
+   "546.9": "a",
+   "548.34": ""
+  }
+ },
+ {
+  "id": "k03",
+  "cap": "cap10_01-08",
+  "a": 78,
+  "b": 97.2,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "“Mas eu só tenho WhatsApp.”",
+   "Então varie o jeito de falar."
+  ],
+  "cta": "EQ",
+  "clip_guess": 72
+ },
+ {
+  "id": "k04",
+  "cap": "cap11_01-12",
+  "a": 126,
+  "b": 182,
+  "label": "ESTER ZEN · LIDERANÇA",
+  "hook": [
+   "O comercial é o teu filho.",
+   "Sem pai, ninguém cuida."
+  ],
+  "cta": "LI",
+  "clip_guess": 119
+ },
+ {
+  "id": "k05",
+  "cap": "cap11_01-12",
+  "a": 398,
+  "b": 458,
+  "label": "ESTER ZEN · LIDERANÇA",
+  "hook": [
+   "“Saia da operação”?",
+   "Vou te contar: não vai rolar."
+  ],
+  "cta": "LI",
+  "clip_guess": 391
+ },
+ {
+  "id": "k07",
+  "cap": "cap11_01-12",
+  "a": 902.5,
+  "b": 934.5,
+  "label": "ESTER ZEN · LIDERANÇA",
+  "hook": [
+   "Não tem gente pronta",
+   "no mercado."
+  ],
+  "cta": "LI",
+  "fix": {
+   "arranjar": "ranger"
+  },
+  "clip_guess": 896
+ },
+ {
+  "id": "k08",
+  "cap": "cap12_01-12",
+  "a": 56.0,
+  "b": 106,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Para casar com o cliente,",
+   "primeiro namore."
+  ],
+  "cta": "EQ",
+  "fix": {},
+  "fixt": {
+   "63.61": "namorar"
+  },
+  "drop": [
+   "63.73",
+   "63.81"
+  ],
+  "clip_guess": 49
+ },
+ {
+  "id": "k09",
+  "cap": "cap12_01-12",
+  "a": 128,
+  "b": 176,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Ela lotou a agenda",
+   "sem fazer promoção."
+  ],
+  "cta": "EQ",
+  "clip_guess": 121
+ },
+ {
+  "id": "k10",
+  "cap": "cap13_01-12",
+  "a": 470,
+  "b": 515.5,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Sua lista de clientes",
+   "é dinheiro na mesa."
+  ],
+  "cta": "EQ",
+  "clip_guess": 463
+ },
+ {
+  "id": "k11",
+  "cap": "cap13_01-12",
+  "a": 209.5,
+  "b": 249.5,
+  "label": "ESTER ZEN · ATENDIMENTO",
+  "hook": [
+   "Cliente sem notícia",
+   "inventa a própria história."
+  ],
+  "cta": "EQ",
+  "clip_guess": 199
+ },
+ {
+  "id": "k12",
+  "cap": "cap13_01-12",
+  "a": 536.7,
+  "b": 566,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Personalizar não é",
+   "escrever o nome do cliente."
+  ],
+  "cta": "EQ",
+  "clip_guess": 534,
+  "fixt": {
+   "536.84": "“Ester,",
+   "538.38": "no",
+   "538.78": "carrinho.”"
+  }
+ },
+ {
+  "id": "k13",
+  "cap": "cap13_01-12",
+  "a": 126,
+  "b": 146,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "“Mas vai dar trabalho.”",
+   "O que é possível para você?"
+  ],
+  "cta": "EQ",
+  "clip_guess": 119
+ },
+ {
+  "id": "k14",
+  "cap": "cap13_01-12",
+  "a": 406,
+  "b": 467,
+  "label": "ESTER ZEN · VENDAS",
+  "hook": [
+   "Fez uma vez e não deu certo?",
+   "Mude o jeito, não desista."
+  ],
+  "cta": "EQ",
+  "clip_guess": 399,
+  "fixt": {
+   "411.03": "E"
+  }
+ }
+]
